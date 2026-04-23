@@ -1,0 +1,58 @@
+{%extends 'base.html'%}
+{%load static%}
+{%block contents%}
+  <section class="bg-light">
+        <div class="container py-5">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto">
+                    <h1 class="h3">Real time-Employee Emotion Detection system (RtEED) using Machine Learning</h1>
+                    <p>
+                       Real time Employee Emotion Detection System (RtEED) has been proposed to automatically detect employee emotions in real time using machine learning. RtEED system helps the employer can check well-being of employees and identified emotion will be intimated to respective employee through messages. Thereby employees can make better decisions, they can improve their concentration level towards work and adopt to the healthier life style and much productive work styles. CMU Multi-PIE Face Data is used to train machine learning model. Each employee will be equipped with a webcam to capture facial expression of an employee in real time. The RtEED system designed to identify six emotions such as happiness, sadness, surprise, fear, disgust and anger through the captured images.
+                    </p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="card h-100">
+                        <a href="shop-single.html">
+                            <img src="{%static './img/feature_prod_01.jpg'%}" class="card-img-top" alt="...">
+                        </a>
+                        <div class="card-body">
+                            <a href="shop-single.html" class="h2 text-decoration-none text-dark">Artificial Intelligence</a>
+                            <p class="card-text">
+                                Artificial intelligence is the simulation of human intelligence processes by machines, especially computer systems. Specific applications of AI include expert systems, natural language processing, speech recognition and machine vision
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="card h-100">
+                        <a href="shop-single.html">
+                            <img src="{%static './img/feature_prod_02.jpg'%}" class="card-img-top" alt="...">
+                        </a>
+                        <div class="card-body">
+                            <a href="shop-single.html" class="h2 text-decoration-none text-dark">Machine learning</a>
+                            <p class="card-text">
+                                Machine learning is a method of data analysis that automates analytical model building. It is a branch of artificial intelligence based on the idea that systems can learn from data, identify patterns and make decisions with minimal human intervention.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="card h-100">
+                        <a href="shop-single.html">
+                            <img src="{%static './img/feature_prod_03.jpg'%}" class="card-img-top" alt="...">
+                        </a>
+                        <div class="card-body">
+                            <a href="shop-single.html" class="h2 text-decoration-none text-dark">Data Science</a>
+                            <p class="card-text">
+                                Data science is an interdisciplinary field that uses scientific methods, processes, algorithms and systems to extract knowledge and insights from noisy, structured and unstructured data, and apply knowledge and actionable insights from data across a broad range of application domains.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{%endblock%}

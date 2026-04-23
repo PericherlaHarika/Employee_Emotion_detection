@@ -1,0 +1,45 @@
+{%extends 'users/userbase.html'%}
+{%load static%}
+{%block contents%}
+  <section class="bg-light">
+        <div class="container py-5">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto">
+                    <h1 class="h3">Real time-Employee Emotion Detection system (RtEED) using Machine Learning</h1>
+                    <p>
+                    <h3>Detected Employee Emotions</h3>
+                              </p>
+                </div>
+            </div>
+            <div class="row">
+               <table border="2px" class="table table-hover">
+                    <thead>
+                    <tr class="table-danger">
+                        <th scope="col">S.No</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Login ID</th>
+                        <th scope="col">Detected Emotions</th>
+                        <th scope="col">Count</th>
+                        <th scope="col">Test Date</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    {% for i in data %}
+                    <tr scope="row" style="color: BLUE; background-color:White">
+                        <td>{{forloop.counter}}</td>
+                        <td>{{i.user_name}}</td>
+                        <td>{{i.login_id}}</td>
+                        <td>{{i.emotion}}</td>
+                        <td>{{i.count}}</td>
+                        <td>{{i.c_date}}</td>
+                    {% endfor %}
+
+
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+    </section>
+
+{%endblock%}
